@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Sonomi" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Sonomi.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Sonomi.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Sonomi.BodySmall</item>
+    </style>
+</resources>

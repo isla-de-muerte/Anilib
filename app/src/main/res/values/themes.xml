@@ -1,0 +1,34 @@
+<resources>
+    <style name="Theme.Sonomi" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sonomi_primary</item>
+        <item name="colorOnPrimary">@color/sonomi_on_primary</item>
+        <item name="colorSecondary">@color/sonomi_secondary</item>
+        <item name="android:colorBackground">@color/sonomi_surface</item>
+        <item name="android:textColor">@color/sonomi_on_surface</item>
+
+        <item name="materialCardViewStyle">@style/Widget.Sonomi.Card</item>
+        <item name="textInputStyle">@style/Widget.Sonomi.TextInput</item>
+        <item name="materialButtonStyle">@style/Widget.Sonomi.Button</item>
+    </style>
+
+    <style name="Widget.Sonomi.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Sonomi.Radius16</item>
+        <item name="cardBackgroundColor">@color/sonomi_card_bg</item>
+        <item name="cardUseCompatPadding">true</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+
+    <style name="Widget.Sonomi.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/sonomi_outline</item>
+        <item name="boxBackgroundColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Widget.Sonomi.Button" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.Sonomi.Radius16" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

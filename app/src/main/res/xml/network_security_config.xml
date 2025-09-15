@@ -1,0 +1,9 @@
+<network-security-config xmlns:tools="http://schemas.android.com/tools">
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />   <!-- обязательно -->
+            <certificates src="user"
+                tools:ignore="AcceptsUserCertificates" />     <!-- опционально -->
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sonomi</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="password_repeat">Повторите пароль</string>
+    <string name="login">Добро пожаловать!</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="go_register">Нет аккаунта? Регистрация</string>
+    <string name="logout">Выйти из аккаунта</string>
+    <string name="fill_all">Заполните все поля</string>
+    <string name="pass_mismatch">Пароли не совпадают</string>
+    <string name="auth_failed">Не удалось войти: %1$s</string>
+    <string name="reg_failed">Не удалось зарегистрироваться: %1$s</string>
+    <string name="hello_fmt">Здравствуйте, %1$s</string>
+    <string name="anon">пользователь</string>
+    <string name="profile">Профиль</string>
+    <string name="dark_mode">Тёмная тема</string>
+    <string name="dark_theme">Тёмная тема</string>
+    <string name="light_theme">Светлая тема</string>
+    <string name="theme_current">Текущий режим: %1$s</string>
+    <string name="theme_current_placeholder">Текущий режим: —</string>
+    <string name="search_hint">Поиск аниме…</string>
+    <string name="popular">Популярное</string>
+    <string name="details">Детали</string>
+    <string name="episodes">Серий: %1$d</string>
+    <string name="score">Оценка: %1$s</string>
+    <string name="status">Статус: %1$s</string>
+    <string name="add_fav">Добавить в избранное</string>
+    <string name="remove_fav">Удалить из избранного</string>
+    <string name="open_on_shikimori">Открыть на Shikimori</string>
+    <string name="password_confirm">Введите пароль ещё раз</string>
+    <string name="required">Это поле обязательно</string>
+    <string name="min_6_chars">Пароль должен содержать не менее 6 символов</string>
+    <string name="passwords_not_match">Пароли не совпадают</string>
+    <string name="register_success">Регистрация прошла успешно</string>
+    <string name="error">Произошла ошибка</string>
+    <string name="sign_in">Войти</string>
+    <string name="sign_out">Выйти из аккаунта</string>
+    <string name="hello_email">Привет, %1$s</string>
+    <string name="unknown_email">Неизвестно</string>
+</resources>
