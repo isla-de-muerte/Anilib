@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Sonomi"
+rootProject.name = "Anilib"
 include(":app")

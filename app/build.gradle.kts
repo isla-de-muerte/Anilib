@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.sonomi"
+    namespace = "com.example.anilib"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.sonomi"
+        applicationId = "com.example.anilib"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
@@ -47,6 +47,8 @@ dependencies {
     implementation(libs.googleid)
     implementation(libs.firebase.firestore)
     implementation(libs.androidx.preference)
+    implementation(libs.androidx.navigation.fragment)
+    implementation(libs.androidx.navigation.ui)
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)

@@ -1,55 +1,174 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent" android:layout_height="match_parent">
-    <LinearLayout
-        android:orientation="vertical" android:padding="16dp"
-        android:layout_width="match_parent" android:layout_height="wrap_content">
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:overScrollMode="never"
+    android:background="?attr/colorSurface">
 
-        <ImageView
-            android:id="@+id/imgPoster"
-            android:contentDescription="@string/details"
-            android:scaleType="centerCrop"
-            android:layout_width="match_parent" android:layout_height="220dp"/>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp">
 
-        <TextView
-            android:id="@+id/tvTitle"
-            android:textStyle="bold" android:textSize="22sp"
-            android:layout_marginTop="12dp"
-            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <!-- === Постер с эффектом === -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardPoster"
+            android:layout_width="0dp"
+            android:layout_height="240dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="4dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
 
-        <TextView
-            android:id="@+id/tvSub"
-            android:alpha="0.8"
-            android:layout_marginTop="4dp"
-            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
 
-        <TextView
-            android:id="@+id/tvScore"
-            android:layout_marginTop="4dp"
-            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <ImageView
+                    android:id="@+id/imgPoster"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/details"
+                    android:scaleType="centerCrop"
+                    tools:src="@tools:sample/avatars"/>
 
-        <TextView
-            android:id="@+id/tvStatus"
-            android:layout_marginTop="4dp"
-            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <!-- Градиент для читаемости текста поверх постера -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_gravity="bottom"
+                    android:background="@drawable/bg_gradient_bottom"/>
 
-        <TextView
-            android:id="@+id/tvDesc"
-            android:layout_marginTop="12dp"
-            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
 
+        <!-- === Информация об аниме === -->
+        <LinearLayout
+            android:id="@+id/layoutInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cardPoster">
+
+            <!-- Заголовок -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#DE000000"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:lineSpacingExtra="2dp"
+                tools:text="Название аниме"/>
+
+            <!-- Подзаголовок (жанры / год) -->
+            <TextView
+                android:id="@+id/tvSub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:alpha="0.8"
+                android:textColor="#66000000"
+                android:textSize="14sp"
+                tools:text="Фэнтези • Приключения • 2024"/>
+
+            <!-- Рейтинг -->
+            <TextView
+                android:id="@+id/tvScore"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_score_badge"
+                android:drawableStart="@drawable/ic_star_outline"
+                android:drawablePadding="4dp"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:textColor="@color/sonomi_primary"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                tools:text="8.45"/>
+
+            <!-- Статус -->
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_status_chip"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="6dp"
+                android:textColor="#66000000"
+                android:textSize="13sp"
+                tools:text="Онгоинг"/>
+
+            <!-- Разделитель -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="12dp"
+                android:background="#1F000000"/>
+
+            <!-- Описание -->
+            <TextView
+                android:id="@+id/tvDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#99000000"
+                android:textSize="14sp"
+                tools:text="Описание аниме..."/>
+
+        </LinearLayout>
+
+        <!-- === Кнопка "В избранное" === -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnFav"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="20dp"
             android:text="@string/add_fav"
-            android:layout_marginTop="16dp"
-            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            app:backgroundTint="@color/sonomi_primary"
+            app:cornerRadius="14dp"
+            app:elevation="2dp"
+            app:icon="@drawable/ic_heart_outline"
+            app:iconGravity="start"
+            app:iconPadding="10dp"
+            app:iconTint="@color/white"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/layoutInfo"/>
 
-
-
+        <!-- === Индикатор загрузки === -->
         <ProgressBar
             android:id="@+id/progress"
             android:visibility="gone"
-            android:layout_marginTop="8dp"
-            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
-    </LinearLayout>
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:indeterminateTint="@color/sonomi_primary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnFav"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Sonomi</string>
+    <string name="app_name">Anilib</string>
     <string name="email">Email</string>
     <string name="password">Пароль</string>
     <string name="password_repeat">Повторите пароль</string>
@@ -39,4 +39,6 @@
     <string name="sign_out">Выйти из аккаунта</string>
     <string name="hello_email">Привет, %1$s</string>
     <string name="unknown_email">Неизвестно</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>

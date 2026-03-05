@@ -1,10 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="sonomi_primary">#6750A4</color>
+    <color name="sonomi_primary">#D4613E</color>       <!-- Оранжевый из лого -->
     <color name="sonomi_on_primary">#FFFFFF</color>
-    <color name="sonomi_secondary">#625B71</color>
-    <color name="sonomi_surface">#FFFBFE</color>
-    <color name="sonomi_on_surface">#1C1B1F</color>
-    <color name="sonomi_outline">#79747E</color>
+    <color name="sonomi_secondary">#E57B5A</color>
+    <color name="sonomi_surface">#FFFFFF</color>
+    <color name="sonomi_on_surface">#DE000000</color>
+    <color name="sonomi_outline">#33000000</color>
     <color name="sonomi_card_bg">#FFFFFF</color>
+
+    <!-- Алиасы для удобства -->
+    <color name="text">#D4613E</color>
+    <color name="white">#FFFFFF</color>
 </resources>

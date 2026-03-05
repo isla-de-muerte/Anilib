@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
@@ -7,7 +8,7 @@
 
     <fragment
         android:id="@+id/authGateFragment"
-        android:name="com.example.sonomi.ui.AuthGateFragment"
+        android:name="com.example.anilib.ui.AuthGateFragment"
         android:label="AuthGate">
         <action
             android:id="@+id/action_authGate_to_login"
@@ -21,7 +22,7 @@
 
     <fragment
         android:id="@+id/loginFragment"
-        android:name="com.example.sonomi.ui.login.LoginFragment"
+        android:name="com.example.anilib.ui.login.LoginFragment"
         android:label="@string/login">
         <action android:id="@+id/action_login_to_register" app:destination="@id/registerFragment"/>
         <action android:id="@+id/action_login_to_home" app:destination="@id/homeFragment"
@@ -30,7 +31,7 @@
 
     <fragment
         android:id="@+id/registerFragment"
-        android:name="com.example.sonomi.ui.register.RegisterFragment"
+        android:name="com.example.anilib.ui.register.RegisterFragment"
         android:label="@string/register"
         tools:layout="@layout/fragment_register">
         <action
@@ -49,26 +50,26 @@
 
     <fragment
         android:id="@+id/profileFragment"
-        android:name="com.example.sonomi.ui.profile.ProfileFragment"
+        android:name="com.example.anilib.ui.profile.ProfileFragment"
         android:label="@string/profile" />
 
     <fragment
         android:id="@+id/homeFragment"
-        android:name="com.example.sonomi.ui.home.HomeFragment"
+        android:name="com.example.anilib.ui.home.HomeFragment"
         android:label="@string/app_name">
         <action android:id="@+id/action_home_to_details" app:destination="@id/detailsFragment"/>
     </fragment>
 
     <fragment
         android:id="@+id/favoritesFragment"
-        android:name="com.example.sonomi.ui.favorites.FavoritesFragment"
+        android:name="com.example.anilib.ui.favorites.FavoritesFragment"
         android:label="Избранное" >
         <action android:id="@+id/action_favorites_to_details" app:destination="@id/detailsFragment" />
     </fragment>
 
     <fragment
         android:id="@+id/detailsFragment"
-        android:name="com.example.sonomi.ui.details.DetailsFragment"
+        android:name="com.example.anilib.ui.details.DetailsFragment"
         android:label="@string/details">
         <argument android:name="animeId" app:argType="integer"/>
         <argument android:name="title" app:argType="string"/>
